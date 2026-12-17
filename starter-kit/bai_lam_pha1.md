@@ -1,8 +1,8 @@
 # BÀI LÀM PHA 1 – HACKATHON 01
 
 - **Mã đề:** 09
-- **Họ tên:**
-- **Lớp:**
+- **Họ tên:Hà NGcoj Hoàng Tân 
+- **Lớp:cntt5 
 - **Link repository:**
 - **Hệ điều hành (Windows/macOS):**
 - **Phiên bản Python (gõ `python --version`):**
